@@ -33,7 +33,7 @@
 | ⌘ **Launcher** | Launch apps and websites, calculator, unit converter, currency rates and web search in Google or Yandex. |
 | 📋 **Clipboard** | Clipboard history with search. Pin what you need and it stays. |
 | 📲 **Transfer** | Text and files between your phone and your computer over Wi-Fi. The phone only needs a browser: point the camera at the QR code. |
-| 📝 **Notes and timer** | Notes with your own tabs, a timer and Pomodoro. Everything saves itself. |
+| 📝 **Notes and timer** | Notes with your own tabs and a timer with 1, 5, 10 and 25 minute presets or any time you type. Notes save themselves. |
 | 🎨 **Themes and languages** | Dark and light themes, English and Russian interface. Menus and dropdowns match the island too. |
 | 🔤 **Text** | Keyboard layout fix (English ↔ Russian), transliteration, letter case, Base64, JSON formatting and text recognition from images. |
 | 🖥 **System monitor** | CPU load, memory, system disk and sensor temperatures, one click on the tray icon away. |
