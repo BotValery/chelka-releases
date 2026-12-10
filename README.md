@@ -34,7 +34,7 @@
 | 📋 **Clipboard** | Clipboard history with search. Pin what you need and it stays. |
 | 📲 **Transfer** | Text and files between your phone and your computer over Wi-Fi. The phone only needs a browser: point the camera at the QR code. |
 | 📝 **Notes and timer** | Notes with your own tabs, a timer and Pomodoro. Everything saves itself. |
-| 🎨 **Themes and languages** | Dark and light themes, English and Russian interface. |
+| 🎨 **Themes and languages** | Dark and light themes, English and Russian interface. Menus and dropdowns match the island too. |
 | 🔤 **Text** | Keyboard layout fix (English ↔ Russian), transliteration, letter case, Base64, JSON formatting and text recognition from images. |
 | 🖥 **System monitor** | CPU load, memory, system disk and sensor temperatures, one click on the tray icon away. |
 
@@ -42,7 +42,7 @@ The island hides itself in fullscreen games and videos and comes back when you l
 
 ## Installation
 
-1. Download [`ChelkaSetup.exe`](https://github.com/BotValery/chelka-releases/releases/latest/download/ChelkaSetup.exe) and run it. No administrator rights are needed.
+1. Download [`ChelkaSetup.exe`](https://github.com/BotValery/chelka-releases/releases/latest/download/ChelkaSetup.exe) and run it. No administrator rights are needed. In the first window, pick English or Russian: Chelka will use the same language.
 2. Open Chelka from the Start menu. Its icon appears in the tray next to the clock. If you don't see it, expand the hidden icons with the arrow.
 3. To start Chelka with Windows, right-click the icon and turn on **Start with Windows**.
 
@@ -53,6 +53,7 @@ The island hides itself in fullscreen games and videos and comes back when you l
 
 - **Hover** over the island to expand it. Move the cursor away and it collapses.
 - **📌** keeps the island expanded, **⚙** opens the settings.
+- **Right-click** clipboard entries, note tabs and text fields for a menu. The island stays open while it is shown.
 - **Left-click the tray icon** for the system monitor, **right-click** for the menu: launcher, text from screen, settings, what's new, autostart and exit.
 
 ### Shortcuts
@@ -109,7 +110,7 @@ In the **Text** tab, open an image file or paste one from the clipboard, and the
 
 ### Language and theme
 
-In **Settings → Appearance** you can pick the language (by default the same as Windows) and the theme: dark or light. Changes apply after a restart; a **Restart** button appears right there.
+Chelka's language is picked during installation. You can change it and the theme, dark or light, in **Settings → Appearance**, where the language list also has a **Same as Windows** option. Changes apply after a restart; a **Restart** button appears right there.
 
 ### CPU temperature
 
