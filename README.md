@@ -19,7 +19,7 @@
 </div>
 
 <p align="center">
-  <img src="assets/island.png" width="760" alt="The island with the player, weather and forecast">
+  <img src="assets/island-en.png" width="760" alt="The island with the player, weather and forecast">
 </p>
 
 ---
@@ -33,7 +33,7 @@
 | ⌘ **Launcher** | Launch apps and websites, calculator, unit converter, currency rates and web search in Google or Yandex. |
 | 📋 **Clipboard** | Clipboard history with search. Pin what you need and it stays. |
 | 📲 **Transfer** | Text and files between your phone and your computer over Wi-Fi. The phone only needs a browser: point the camera at the QR code. |
-| 📝 **Notes and timer** | Notes with your own tabs and timer. Everything saves itself. |
+| 📝 **Notes and timer** | Notes with your own tabs, a timer and Pomodoro. Everything saves itself. |
 | 🎨 **Themes and languages** | Dark and light themes, English and Russian interface. |
 | 🔤 **Text** | Keyboard layout fix (English ↔ Russian), transliteration, letter case, Base64, JSON formatting and text recognition from images. |
 | 🖥 **System monitor** | CPU load, memory, system disk and sensor temperatures, one click on the tray icon away. |
@@ -69,7 +69,7 @@ Any shortcut can be changed in **Settings → Shortcuts**: click the shortcut an
 
 ### What the launcher understands
 
-<p align="center"><img src="assets/launcher.png" width="620" alt="Launcher: converting euros to rubles"></p>
+<p align="center"><img src="assets/launcher-en.png" width="620" alt="Launcher: converting euros to dollars"></p>
 
 | Query | Result |
 | --- | --- |
@@ -93,7 +93,7 @@ Click an item to copy it again. Hover over an item and click the pin on the righ
 
 ### Transfer to and from your phone
 
-<p align="center"><img src="assets/transfer.png" width="620" alt="The Transfer tab with a QR code"></p>
+<p align="center"><img src="assets/transfer-en.png" width="620" alt="The Transfer tab with a QR code"></p>
 
 1. Open the **Transfer** tab and click **Turn on**.
 2. Point your phone camera at the QR code. Chelka's page opens; no app is needed on the phone.
