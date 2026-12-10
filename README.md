@@ -1,169 +1,180 @@
 <div align="center">
 
-<img src="assets/icon.png" width="112" alt="Чёлка">
+**English** · [Русский](README.ru.md)
 
-# Чёлка
+<img src="assets/icon.png" width="112" alt="Chelka">
 
-**Динамический островок для Windows.** Музыка, погода, заметки, передача файлов с телефона и быстрые инструменты в аккуратной «чёлке» вверху экрана.
+# Chelka
 
-[![Последняя версия](https://img.shields.io/github/v/release/BotValery/chelka-releases?label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=ff9f0a)](https://github.com/BotValery/chelka-releases/releases/latest)
-[![Загрузки](https://img.shields.io/github/downloads/BotValery/chelka-releases/total?label=%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8&color=30d158)](https://github.com/BotValery/chelka-releases/releases)
+**A notch-style island for Windows.** Music, weather, notes, phone file transfer and handy tools in a neat island at the top of your screen.
+
+[![Latest version](https://img.shields.io/github/v/release/BotValery/chelka-releases?label=version&color=ff9f0a)](https://github.com/BotValery/chelka-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/BotValery/chelka-releases/total?label=downloads&color=30d158)](https://github.com/BotValery/chelka-releases/releases)
 ![Windows 10 / 11](https://img.shields.io/badge/Windows-10%202004%2B%20%7C%2011-0078d4)
 
-### [⬇ Скачать ChelkaSetup.exe](https://github.com/BotValery/chelka-releases/releases/latest/download/ChelkaSetup.exe)
+### [⬇ Download ChelkaSetup.exe](https://github.com/BotValery/chelka-releases/releases/latest/download/ChelkaSetup.exe)
 
-[Все версии](https://github.com/BotValery/chelka-releases/releases) · [Сообщить о проблеме](https://github.com/BotValery/chelka-releases/issues)
+[All versions](https://github.com/BotValery/chelka-releases/releases) · [Report a problem](https://github.com/BotValery/chelka-releases/issues)
 
 </div>
 
 <p align="center">
-  <img src="assets/island.png" width="760" alt="Островок с плеером, погодой и прогнозом">
+  <img src="assets/island.png" width="760" alt="The island with the player, weather and forecast">
 </p>
 
 ---
 
-## Что умеет
+## Features
 
 | | |
 | --- | --- |
-| 🎵 **Плеер** | Название, исполнитель, обложка и управление треком из любого плеера Windows: Spotify, Яндекс Музыка, браузер, VK. При смене трека островок на пару секунд показывает его название. |
-| 🌤 **Погода** | Текущая погода для выбранного города и прогноз на 12 часов вперёд. Город ищется по мере ввода. |
-| ⌘ **Строка** | Запуск приложений и сайтов, калькулятор, конвертер единиц и валют по курсу ЦБ, поиск в Яндексе или Google. |
-| 📋 **Буфер** | История буфера обмена с поиском и быстрой вставкой. |
-| 📲 **Передача** | Текст и файлы между телефоном и компьютером по Wi-Fi. На телефоне хватит браузера: наведите камеру на QR-код. |
-| 📝 **Заметки и таймер** | Заметки со своими вкладками, таймер и помодоро. Всё сохраняется само. |
-| 🔤 **Текст** | Исправление раскладки, транслит, регистр, Base64, форматирование JSON и распознавание текста с картинок. |
-| 🖥 **Системный монитор** | Загрузка процессора, память, системный диск и температуры датчиков по клику на значок в трее. |
+| 🎵 **Player** | Title, artist, cover art and playback controls for any Windows player: Spotify, Apple Music, music in the browser and more. When the track changes, the island shows its name for a moment. |
+| 🌤 **Weather** | Current weather for your city and a 12-hour forecast. The city is found as you type. |
+| ⌘ **Launcher** | Launch apps and websites, calculator, unit converter, currency rates and web search in Google or Yandex. |
+| 📋 **Clipboard** | Clipboard history with search. Pin what you need and it stays. |
+| 📲 **Transfer** | Text and files between your phone and your computer over Wi-Fi. The phone only needs a browser: point the camera at the QR code. |
+| 📝 **Notes and timer** | Notes with your own tabs, a timer and Pomodoro. Everything saves itself. |
+| 🎨 **Themes and languages** | Dark and light themes, English and Russian interface. |
+| 🔤 **Text** | Keyboard layout fix (English ↔ Russian), transliteration, letter case, Base64, JSON formatting and text recognition from images. |
+| 🖥 **System monitor** | CPU load, memory, system disk and sensor temperatures, one click on the tray icon away. |
 
-Островок сам прячется в полноэкранных играх и видео и возвращается, когда вы из них выходите.
+The island hides itself in fullscreen games and videos and comes back when you leave them.
 
-## Установка
+## Installation
 
-1. Скачайте [`ChelkaSetup.exe`](https://github.com/BotValery/chelka-releases/releases/latest/download/ChelkaSetup.exe) и запустите его. Права администратора не нужны.
-2. Откройте «Чёлку» из меню «Пуск». Её значок появится в трее рядом с часами. Если его не видно, разверните скрытые значки стрелкой.
-3. Чтобы Чёлка запускалась вместе с Windows, нажмите правой кнопкой по значку и включите **Запуск с Windows**.
+1. Download [`ChelkaSetup.exe`](https://github.com/BotValery/chelka-releases/releases/latest/download/ChelkaSetup.exe) and run it. No administrator rights are needed.
+2. Open Chelka from the Start menu. Its icon appears in the tray next to the clock. If you don't see it, expand the hidden icons with the arrow.
+3. To start Chelka with Windows, right-click the icon and turn on **Start with Windows**.
 
 > [!NOTE]
-> Нужна Windows 10 версии 2004 или новее либо Windows 11, 64-битная. Устанавливать .NET отдельно не нужно, всё уже внутри установщика.
+> Requires 64-bit Windows 10 version 2004 or later, or Windows 11. You don't need to install .NET separately, everything is inside the installer.
 
-## Как пользоваться
+## How to use
 
-- **Наведите курсор** на островок, чтобы раскрыть его. Уберите курсор, и он свернётся.
-- **📌** закрепляет островок раскрытым, **⚙** открывает настройки.
-- **Левый клик по значку в трее** открывает системный монитор, **правый** открывает меню: строка, текст с экрана, настройки, автозапуск и выход.
+- **Hover** over the island to expand it. Move the cursor away and it collapses.
+- **📌** keeps the island expanded, **⚙** opens the settings.
+- **Left-click the tray icon** for the system monitor, **right-click** for the menu: launcher, text from screen, settings, what's new, autostart and exit.
 
-### Горячие клавиши
+### Shortcuts
 
-| Сочетание | Действие |
+| Shortcut | Action |
 | --- | --- |
-| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>I</kbd> | Скрыть или вернуть островок |
-| <kbd>Alt</kbd> + <kbd>Space</kbd> | Открыть строку |
-| <kbd>Pause</kbd> или <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>R</kbd> | Исправить раскладку выделенного текста |
-| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd> | Выделить область экрана и скопировать текст с неё |
-| <kbd>Esc</kbd> | Свернуть островок |
+| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>I</kbd> | Hide or show the island |
+| <kbd>Alt</kbd> + <kbd>Space</kbd> | Open the launcher |
+| <kbd>Pause</kbd> or <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>R</kbd> | Fix the keyboard layout of the selected text |
+| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd> | Select an area of the screen and copy the text in it |
+| <kbd>Esc</kbd> | Collapse the island |
 
-Любое сочетание можно поменять в **Настройки → Горячие клавиши**: нажмите на сочетание и введите новое. Кнопка **↺** возвращает исходное, **×** отключает. Там же видно, какие сочетания удалось зарегистрировать, а какие заняты другими программами.
+Any shortcut can be changed in **Settings → Shortcuts**: click the shortcut and press a new one. **↺** restores the default, **×** turns it off. You'll also see which shortcuts are taken by other programs.
 
-### Что понимает строка
+### What the launcher understands
 
-<p align="center"><img src="assets/launcher.png" width="620" alt="Строка: перевод евро в рубли по курсу ЦБ"></p>
+<p align="center"><img src="assets/launcher.png" width="620" alt="Launcher: converting euros to rubles"></p>
 
-| Запрос | Результат |
+| Query | Result |
 | --- | --- |
-| `12*34`, `2^10`, `sqrt(2)`, `3x4` | Вычисления |
-| `200 + 15%`, `15% от 200` | Проценты |
-| `20 евро в рубли`, `100$`, `5000 ₸` | Валюты по курсу ЦБ на текущую дату |
-| `5 миль`, `100 фаренгейта в цельсии`, `1 гб в мб` | Длина, масса, объём, температура, площадь, данные, время, давление, энергия, скорость |
-| `блокн`, `telegram` | Запуск приложений из меню «Пуск» и с рабочего стола |
-| `github.com` | Открыть сайт |
-| Любой другой текст | Поиск в Яндексе или Google |
+| `12*34`, `2^10`, `sqrt(2)`, `3x4` | Math |
+| `200 + 15%`, `15% of 200` | Percentages |
+| `20 euro to rub`, `100$`, `5000 ₸` | Currencies at the Bank of Russia rate for today |
+| `5 miles in km`, `100 fahrenheit in celsius`, `1 gb in mb` | Length, weight, volume, temperature, area, data, time, pressure, energy, speed |
+| `notep`, `telegram` | Launch apps from the Start menu and the desktop |
+| `github.com` | Open a website |
+| Anything else | Search in Google or Yandex |
 
-Стрелки <kbd>↑</kbd> <kbd>↓</kbd> выбирают строку, <kbd>Enter</kbd> выполняет. Результат вычисления копируется в буфер.
+<kbd>↑</kbd> <kbd>↓</kbd> select a row, <kbd>Enter</kbd> runs it. A calculation result is copied to the clipboard.
 
-### Заметки
+### Clipboard
 
-Кнопка **+** добавляет вкладку, двойной щелчок по вкладке переименовывает её, правая кнопка открывает меню с переименованием и удалением.
+Click an item to copy it again. Hover over an item and click the pin on the right to pin it: pinned items stay on top and aren't removed by **Clear**. <kbd>Ctrl</kbd> + <kbd>P</kbd> pins too.
 
-### Передача с телефона и на телефон
+### Notes
 
-<p align="center"><img src="assets/transfer.png" width="620" alt="Вкладка «Передача» с QR-кодом"></p>
+**+** adds a tab, double-click a tab to rename it, right-click for rename and delete.
 
-1. Откройте вкладку **Передача** и нажмите **Включить**.
-2. Наведите камеру телефона на QR-код. Откроется страница Чёлки, приложение на телефон ставить не нужно.
-3. С телефона отправьте текст или файлы. Текст сразу попадёт в буфер обмена компьютера, файлы сохранятся в `Загрузки\Чёлка`. Папку можно поменять в **Настройки → Передача**.
-4. Чтобы отправить на телефон, напишите текст во вкладке или перетащите файлы на островок. На телефоне появятся кнопки **Копировать** и **Скачать**.
+### Transfer to and from your phone
+
+<p align="center"><img src="assets/transfer.png" width="620" alt="The Transfer tab with a QR code"></p>
+
+1. Open the **Transfer** tab and click **Turn on**.
+2. Point your phone camera at the QR code. Chelka's page opens; no app is needed on the phone.
+3. Send text or files from the phone. Text goes straight to the computer's clipboard, files are saved to `Downloads\Chelka`. You can change the folder in **Settings → Transfer**.
+4. To send to the phone, type text in the tab or drop files onto the island. **Copy** and **Download** buttons appear on the phone.
 
 > [!IMPORTANT]
-> Телефон и компьютер должны быть в одной сети Wi-Fi. При первом включении Windows спросит про доступ к сети, разрешите его для частных сетей. В адресе есть случайный ключ, а через 10 минут без активности передача выключается сама. Соединение внутри сети не шифруется, поэтому в общественных Wi-Fi лучше не передавать личное.
+> The phone and the computer must be on the same Wi-Fi network. The first time, Windows asks about network access: allow it for private networks. The address contains a random key, and the transfer turns off after 10 minutes of inactivity. The connection inside your network is not encrypted, so avoid sending anything private on public Wi-Fi.
 
-### Текст с картинки
+### Text from images
 
-В разделе **Текст** откройте картинку из файла или вставьте её из буфера, и распознанный текст появится в редакторе. Сочетание <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd> распознаёт выделенную область экрана сразу в буфер. Русский и английский распознаются прямо на компьютере, без интернета.
+In the **Text** tab, open an image file or paste one from the clipboard, and the recognized text appears in the editor. <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd> recognizes a selected area of the screen straight into the clipboard. English and Russian are recognized on your computer, without the internet.
 
-### Температура процессора
+### Language and theme
 
-Если в системном мониторе нет температуры ЦП, откройте **Настройки → Системный монитор** и нажмите **Подключить**. Windows попросит права администратора, чтобы установить фоновый датчик. Какие датчики доступны, зависит от оборудования.
+In **Settings → Appearance** you can pick the language (by default the same as Windows) and the theme: dark or light. Changes apply after a restart; a **Restart** button appears right there.
 
-## Обновления
+### CPU temperature
 
-Чёлка сама проверяет обновления при запуске и раз в сутки. Когда выйдет новая версия, нажмите **Обновить** в настройках или в меню трея: Чёлка скачает установщик, проверит его подпись и контрольную сумму, установит и перезапустится. Проверить вручную можно в **Настройки → Обновления**.
+If the system monitor shows no CPU temperature, open **Settings → System monitor** and click **Turn on**. Windows asks for administrator rights to install the background sensor. Which sensors are available depends on your hardware.
+
+## Updates
+
+Chelka checks for updates at startup and once a day. When a new version is out, click **Update** in the settings or in the tray menu: Chelka downloads the installer, checks its signature and checksum, installs it and restarts. You can check manually in **Settings → Updates**. **What's new** there shows what the update will change, and **Changelog** shows the notes for past versions.
 
 > [!TIP]
-> Файл `update.json` в релизах нужен только для встроенного обновления. Для ручной установки скачивайте `ChelkaSetup.exe`.
+> The `update.json` file in the releases is only for the built-in updater. For a manual install, download `ChelkaSetup.exe`.
 
-## Данные и приватность
+## Data and privacy
 
-- Настройки, заметки и история буфера хранятся только на вашем компьютере, в `%LOCALAPPDATA%\Chelka.Windows`. Путь к папке есть внизу окна настроек.
-- В интернет Чёлка обращается только за погодой (Open-Meteo, MET Norway и запасные сервисы), курсами валют ЦБ и проверкой обновлений на GitHub.
-- Распознавание текста и история буфера работают без интернета.
-- Передача идёт напрямую между устройствами в вашей сети, без чужих серверов.
+- Settings, notes and clipboard history stay on your computer, in `%LOCALAPPDATA%\Chelka.Windows`. The folder path is shown at the bottom of the settings window.
+- Chelka goes online only for the weather (Open-Meteo, MET Norway and fallback services), Bank of Russia exchange rates, update checks and release notes on GitHub.
+- Text recognition and clipboard history work offline.
+- Transfer goes directly between devices on your network, with no third-party servers.
 
-## Если что-то не так
+## Troubleshooting
 
 <details>
-<summary><b>Windows не даёт запустить установщик</b></summary>
+<summary><b>Windows won't run the installer</b></summary>
 
-Фильтр SmartScreen может предупредить о малоизвестной программе. Нажмите **Подробнее → Выполнить в любом случае**.
+SmartScreen may warn about an unrecognized app. Click **More info → Run anyway**.
 </details>
 
 <details>
-<summary><b>Островок пропал</b></summary>
+<summary><b>The island is gone</b></summary>
 
-Островок скрывается в полноэкранных приложениях и по <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>I</kbd>. Нажмите это сочетание или выберите **Открыть островок** в меню значка в трее.
+The island hides in fullscreen apps and with <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>I</kbd>. Press that shortcut or choose **Open the island** in the tray icon menu.
 </details>
 
 <details>
-<summary><b>Не работает горячая клавиша</b></summary>
+<summary><b>A shortcut doesn't work</b></summary>
 
-Скорее всего, сочетание уже занято другой программой. Откройте **Настройки → Горячие клавиши** и назначьте другое.
+It's most likely taken by another program. Open **Settings → Shortcuts** and assign a different one.
 </details>
 
 <details>
-<summary><b>Не показывается музыка</b></summary>
+<summary><b>Music doesn't show up</b></summary>
 
-Чёлка читает системные медиасессии Windows. Плеер должен показывать трек во всплывающем окне громкости Windows. В браузере начните воспроизведение заново, если вкладка была открыта до запуска Чёлки.
+Chelka reads Windows media sessions. Your player has to show the track in the Windows volume flyout. In a browser, restart playback if the tab was opened before Chelka started.
 </details>
 
 <details>
-<summary><b>Телефон не открывает страницу передачи</b></summary>
+<summary><b>The phone can't open the transfer page</b></summary>
 
-Проверьте, что телефон подключён к тому же Wi-Fi, что и компьютер, а не к мобильному интернету. Если Windows спрашивала про доступ к сети и вы его запретили, разрешите Чёлку в **Брандмауэр Защитника Windows → Разрешение взаимодействия с приложением**. В гостевых и общественных сетях устройства часто изолированы друг от друга.
+Make sure the phone is on the same Wi-Fi as the computer, not on mobile data. If Windows asked about network access and you denied it, allow Chelka in **Windows Defender Firewall → Allow an app through firewall**. Guest and public networks often isolate devices from each other.
 </details>
 
 <details>
-<summary><b>Не показывается погода</b></summary>
+<summary><b>Weather doesn't show up</b></summary>
 
-Проверьте подключение к интернету и выберите город заново в **Настройки → Погода**. Если один сервис погоды недоступен, Чёлка сама переключится на другой.
+Check your internet connection and choose the city again in **Settings → Weather**. If one weather service is down, Chelka switches to another one by itself.
 </details>
 
-## Обратная связь
+## Feedback
 
-Нашли ошибку или есть идея? [Создайте issue](https://github.com/BotValery/chelka-releases/issues) и укажите:
+Found a bug or have an idea? [Open an issue](https://github.com/BotValery/chelka-releases/issues) and include:
 
-- версию Чёлки (она есть в **Настройки → Обновления**);
-- версию Windows;
-- что вы делали и что пошло не так. Скриншот очень помогает.
+- the Chelka version (shown in **Settings → Updates**);
+- your Windows version;
+- what you did and what went wrong. A screenshot helps a lot.
 
-## Благодарности
+## Credits
 
-Чёлка использует [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) для датчиков, [Tesseract](https://github.com/tesseract-ocr/tesseract) для распознавания текста, [PawnIO](https://github.com/namazso/PawnIO.Setup) для фонового датчика температуры, [QRCoder](https://github.com/Shane32/QRCoder) для QR-кодов, данные о городах [GeoNames](https://www.geonames.org/), а также погоду [Open-Meteo](https://open-meteo.com/) и [MET Norway](https://api.met.no/). Тексты лицензий устанавливаются вместе с программой.
+Chelka uses [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) for sensors, [Tesseract](https://github.com/tesseract-ocr/tesseract) for text recognition, [PawnIO](https://github.com/namazso/PawnIO.Setup) for the background temperature sensor, [QRCoder](https://github.com/Shane32/QRCoder) for QR codes, city data from [GeoNames](https://www.geonames.org/), and weather from [Open-Meteo](https://open-meteo.com/) and [MET Norway](https://api.met.no/). License texts are installed with the app.
